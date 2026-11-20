@@ -7,7 +7,9 @@ description: "25.11.2026: Gemeinsam Agentic Coden – der JUGF Adventskalender"
 ---
 
 **Falls du dich für die Adventskalender-Veranstaltung am 27.11. anmelden willst, diese ist hier: https://bit.ly/jugf-adventskalender**
- 
+
+Die weiteren Informationen beziehen sich auf die Veranstaltung vom 28.10.
+
 Wie nutzen wir als Java-Entwickler KI im Unternehmen und im Alltag? Was können Coding-Agenten heute übernehmen? Und wo wird es schwierig?
 
 Wie starte ich überhaupt mit Agentic Coding? Kann ich das auch zu Hause nutzen und wenn ja, wie?  
@@ -23,8 +25,4 @@ Mögliche Themen sind zum Beispiel:
 
 ## Ablauf
 
-Bitte meldet euch bei [Nuudle](https://nuudel.digitalcourage.de/hLS7H2g176vqkAav) an.
-
 Dies ist eine Präsenzveranstaltung im Raum 404 der Deutschen Nationalbibliothek: [Anfahrt](https://www.dnb.de/DE/Benutzung/Frankfurt/frankfurt_node.html#doc57382bodyText5). Zum Einlass meldet euch bitte kurz am Empfang.
-
-Die Veranstaltung beginnt um 18:30 Uhr, endet um 20:00 Uhr, danach gehen wir noch Essen & Trinken im [Apfelwein Frank](https://www.apfelweinwirtschaft-frank.de/).
