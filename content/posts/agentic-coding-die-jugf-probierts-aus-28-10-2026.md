@@ -1,11 +1,13 @@
 ---
-title: "28.10.2026: Agentic Coding – die JUGF probiert’s aus"
-date: 2026-10-06T10:41:54+01:00
+title: "25.11.2026: Gemeinsam Agentic Coden – der JUGF Adventskalender"
+date: 2026-10-28T10:41:54+01:00
 draft: false
 featured_image: ""
-description: "28.10.2026: Agentic Coding – die JUGF probiert’s aus"
+description: "25.11.2026: Gemeinsam Agentic Coden – der JUGF Adventskalender"
 ---
 
+**Falls du dich für die Adventskalender-Veranstaltung am 27.11. anmelden willst, diese ist hier: https://bit.ly/jugf-adventskalender**
+ 
 Wie nutzen wir als Java-Entwickler KI im Unternehmen und im Alltag? Was können Coding-Agenten heute übernehmen? Und wo wird es schwierig?
 
 Wie starte ich überhaupt mit Agentic Coding? Kann ich das auch zu Hause nutzen und wenn ja, wie?  
