@@ -6,7 +6,7 @@ featured_image: ""
 description: "25.11.2026: Gemeinsam Agentic Coden – der JUGF Adventskalender"
 ---
 
-**Falls du dich für die Adventskalender-Veranstaltung am 27.11. anmelden willst, diese ist hier: https://bit.ly/jugf-adventskalender**
+**Falls du dich für die Adventskalender-Veranstaltung am Mittwoch, 25.11. ab 18:30 anmelden willst, diese ist hier: https://bit.ly/jugf-adventskalender**
 
 Die weiteren Informationen beziehen sich auf die Veranstaltung vom 28.10.
 
