@@ -6,6 +6,16 @@ featured_image: ""
 description: "25.11.2026: Gemeinsam Agentic Coden – der JUGF Adventskalender"
 ---
 
+**Update 26.11.**
+
+Der Kalender ist hier deployed: https://regal-desert-gy5d.here.now/ (mit dem Skill von https://here.now/).
+
+Ihr könnt mit eurem QR Code jeweils für euer Türchen eine Idee einstellen: einfach den Code scannen, in dem Formular Idee und Name (wird auf der Webseite angezeigt!) eingeben und am 16.12. schauen wir uns die Ideen an und überlegen, was für in dem JUGF 2027 umsetzen können.
+
+Hier nochmal die Instruktionen als Video: https://urban-fjord-hxs2.here.now/
+
+---
+
 Wir bauen einen **interaktiven Adventskalender für eure Ideen**. Unser Ziel: **am Ende des Abends ist dieser Adventskalender als Webseite deployed** und im Internet erreichbar.
 
 Im Kalender könnt ihr dann **Vorschläge für zukünftige JUGF-Veranstaltungen** einstellen: Themen, die euch interessieren, Technologien, die ihr ausprobieren möchtet, oder etwas, das ihr selbst gerne vorstellen würdet.
