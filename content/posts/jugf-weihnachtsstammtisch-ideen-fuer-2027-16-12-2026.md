@@ -21,7 +21,7 @@ Ihr habt keinen QR-Code oder möchtet noch etwas ergänzen? Schickt eure Vorschl
 
 Wir treffen uns **am 16.12.2026 ab 18:30 Uhr** in der **Deutschen Nationalbibliothek, Raum 404**. Zum Einlass meldet euch bitte kurz am Empfang. [Anfahrt](https://www.dnb.de/DE/Benutzung/Frankfurt/frankfurt_node.html#doc57382bodyText5).
 
-Bitte meldet euch bei [Nuudle]() an.
+Bitte meldet euch bei [Nuudle](https://nuudel.digitalcourage.de/NOOIxhQfkwCqzkGd) an.
 
 Wir sammeln und besprechen die eingegangenen Vorschläge und legen gemeinsam die Richtung für das JUGF-Programm 2027 fest. Danach lassen wir den Abend bei Essen und Trinken im [Apfelwein Frank](https://www.apfelweinwirtschaft-frank.de/) ausklingen.
 
