@@ -1,6 +1,6 @@
 ---
 title: "16.12.2026: JUGF-Weihnachtsstammtisch – Ideen für 2027"
-date: 2026-12-10T10:41:54+01:00
+date: 2026-12-10T06:41:54+01:00
 draft: false
 featured_image: ""
 description: "16.12.2026: JUGF-Weihnachtsstammtisch – Ideen für 2027"
