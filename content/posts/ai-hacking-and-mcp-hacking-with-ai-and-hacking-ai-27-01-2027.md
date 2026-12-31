@@ -24,12 +24,12 @@ _Zack, also known as zack0x01, is a bug bounty hunter, penetration tester and cy
 
 ## Ablauf
 
-_Bitte meldet euch bei [Nuudle]() an. Please register at [Nuudle]() for this event._
+_Bitte meldet euch bei [Nuudle](https://nuudel.digitalcourage.de/cy2snGqKif9ZT7xc) an. Please register at [Nuudle](https://nuudel.digitalcourage.de/cy2snGqKif9ZT7xc) for this event._
 
-Das ist eine online Veranstaltung über den [Konferenzserver des Freifunk München](https://meet.ffmuc.net/) 
+Das ist eine online Veranstaltung über den [Freifunk Meet](https://meet.ffmuc.net/). Es ist keine Installation notwendig. 
 
 Ab 18:30 treffen wir uns hier: https://meet.ffmuc.net/jugfmeeting 
 
-This is a remote event using [Freifunk Meet](https://meet.ffmuc.net/).
+This is a remote event using [Freifunk Meet](https://meet.ffmuc.net/). No additional software has to be installed.
 
 We will meet at 6.30pm in this room: https://meet.ffmuc.net/jugfmeeting
